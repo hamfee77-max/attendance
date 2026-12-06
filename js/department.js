@@ -92,10 +92,10 @@ window.DEPT = {
    "role": "admin",
    "title": "مدير النظام",
    "courses": [],
-   "salt": "8325fd7c9a7e2127fdeb2a2509582225",
+   "salt": "a310bb1ce089e91d4015b15f57339c55",
    "iter": 120000,
-   "hash": "45bf4ddb48208c0b0a8f183bce811644375d32780ffe6a9ab264db84bab0d951",
-   "keyHash": "a9e0d6ecfe1b5a126f8994450d015b3c15a3280228f06441dfe81616468d9f26"
+   "hash": "f9138943d8e619fae45dbe1d95c19233a2710e20d31562f7fd6a0c2c54dd5f76",
+   "keyHash": "58dc4f82c433c13ac0cef3dd36e5353e8449ddc5d462f65160f7042cbfd8484f"
   },
   {
    "id": "u_head",
