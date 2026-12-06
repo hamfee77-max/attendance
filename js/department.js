@@ -1,8 +1,8 @@
 // Department file for the Student Attendance app — exported from Settings → Administration.
 // Replace js/department.js on the website with a newly exported file, then publish.
 window.DEPT = {
- "version": 1794642157919,
- "exportedAt": "2026-11-14T07:42:37.919Z",
+ "version": 1796580021013,
+ "exportedAt": "2026-12-06T18:00:21.000Z",
  "config": {
   "institution": {
    "university": [
@@ -128,7 +128,8 @@ window.DEPT = {
    "nameEn": "",
    "role": "lecturer",
    "courses": [
-    "c_g1_5"
+    "c_g1_5",
+    "c_g1B_4"
    ],
    "salt": "458d36ed7773a6cf98b05f8ee1367c6e",
    "iter": 120000,
@@ -144,7 +145,9 @@ window.DEPT = {
     "c_g1_6",
     "c_g1_7",
     "c_g3Y_3",
-    "c_g3Y_7"
+    "c_g3Y_7",
+    "c_g1B_6",
+    "c_g1B_7"
    ],
    "salt": "85e121f0025d4bc1c3e033a10bab4e6f",
    "iter": 120000,
@@ -160,7 +163,9 @@ window.DEPT = {
     "c_g1_1",
     "c_g1_11",
     "c_g2A_10",
-    "c_g2A_14"
+    "c_g2A_14",
+    "c_g1B_3",
+    "c_g1B_11"
    ],
    "salt": "4dd41ef2c28c538e898efc6ac4eac932",
    "iter": 120000,
@@ -430,7 +435,10 @@ window.DEPT = {
    "courses": [
     "c_g1_4",
     "c_g1_7",
-    "c_g1_8"
+    "c_g1_8",
+    "c_g1B_5",
+    "c_g1B_7",
+    "c_g1B_9"
    ],
    "salt": "dc456dbac1e5f5a4ec9b38a476ad723a",
    "iter": 120000,
@@ -593,7 +601,9 @@ window.DEPT = {
     "c_g1_3",
     "c_g1_10",
     "c_g3Y_6",
-    "c_g3Y_10"
+    "c_g3Y_10",
+    "c_g1B_2",
+    "c_g1B_10"
    ],
    "salt": "fe0016bbcf14154b8315aab056b749a9",
    "iter": 120000,
@@ -607,7 +617,9 @@ window.DEPT = {
    "role": "lecturer",
    "courses": [
     "c_g1_2",
-    "c_g1_9"
+    "c_g1_9",
+    "c_g1B_1",
+    "c_g1B_8"
    ],
    "salt": "2bb61b85078eeb7675e70e00d1716c64",
    "iter": 120000,
@@ -621,7 +633,8 @@ window.DEPT = {
    "role": "lecturer",
    "courses": [
     "c_g1_7",
-    "c_g2A_13"
+    "c_g2A_13",
+    "c_g1B_7"
    ],
    "salt": "75654cbb4b1ee6a7124f457a2bc0112a",
    "iter": 120000,
@@ -734,9 +747,18 @@ window.DEPT = {
     "id": "g1",
     "stage": 1,
     "system": "bologna",
-    "section": "",
-    "nameAr": "المرحلة الأولى",
-    "nameEn": "Stage 1",
+    "section": "A",
+    "nameAr": "المرحلة الأولى - بولونيا A",
+    "nameEn": "Stage 1 - Bologna A",
+    "yearId": "2026-2027"
+   },
+   {
+    "id": "g1B",
+    "stage": 1,
+    "system": "bologna",
+    "section": "B",
+    "nameAr": "المرحلة الأولى - بولونيا B",
+    "nameEn": "Stage 1 - Bologna B",
     "yearId": "2026-2027"
    },
    {
@@ -795,6 +817,461 @@ window.DEPT = {
    }
   ],
   "students": [
+   {
+    "id": "s_g1_1",
+    "groupId": "g1",
+    "name": "أحمد علي عبد الرزاق",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_2",
+    "groupId": "g1",
+    "name": "أحمد مهند صفاء",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_3",
+    "groupId": "g1",
+    "name": "أشرف لورين زهير لازم",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_4",
+    "groupId": "g1",
+    "name": "أية نزار اكرم محمد",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_5",
+    "groupId": "g1",
+    "name": "تبارك اكرم حاتم خلف",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_6",
+    "groupId": "g1",
+    "name": "تبارك لؤي عبود محمود",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_7",
+    "groupId": "g1",
+    "name": "دينا طارق ناجي لفته",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_8",
+    "groupId": "g1",
+    "name": "رقية اكرم جعفر",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_9",
+    "groupId": "g1",
+    "name": "رقية اياد ناصر لفته",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_10",
+    "groupId": "g1",
+    "name": "رنا سعد عبد الواحد كاظم",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_11",
+    "groupId": "g1",
+    "name": "زهراء احمد جاسم محمد",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_12",
+    "groupId": "g1",
+    "name": "زهراء عبد المالك حسب الله حميدي",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_13",
+    "groupId": "g1",
+    "name": "زينب صلاح سلمان عبيد",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_14",
+    "groupId": "g1",
+    "name": "طيبة هشام بدن",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_15",
+    "groupId": "g1",
+    "name": "عباس حسين كمال محمد علي",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_16",
+    "groupId": "g1",
+    "name": "عبد الرحمن اياد خليفه جسام",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_17",
+    "groupId": "g1",
+    "name": "عبد الكريم تركي حمد عابد",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_18",
+    "groupId": "g1",
+    "name": "علي محمد جلوب",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_19",
+    "groupId": "g1",
+    "name": "غدير قحطان ماشاء الله",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_20",
+    "groupId": "g1",
+    "name": "فاطمة احمد طاهر",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_21",
+    "groupId": "g1",
+    "name": "فاطمه حيدر سمير حسون",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_22",
+    "groupId": "g1",
+    "name": "ليلى فلاح كريم",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_23",
+    "groupId": "g1",
+    "name": "ماريا محمود يحيى محمود",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_24",
+    "groupId": "g1",
+    "name": "محمد عامر دهام",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_25",
+    "groupId": "g1",
+    "name": "محمد عامر ماجد",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_26",
+    "groupId": "g1",
+    "name": "مريم احمد حمود خليفه",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_27",
+    "groupId": "g1",
+    "name": "مصطفى حسن فلاح",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_28",
+    "groupId": "g1",
+    "name": "مصطفى مروان رشيد",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_29",
+    "groupId": "g1",
+    "name": "منير صلاح حسون",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_30",
+    "groupId": "g1",
+    "name": "موج حميد علوان حمد",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_31",
+    "groupId": "g1",
+    "name": "نبأ محسن علي محسن",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_32",
+    "groupId": "g1",
+    "name": "نرجس صادق قاسم",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1_33",
+    "groupId": "g1",
+    "name": "يوسف حيدر جواد طارش",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_1",
+    "groupId": "g1B",
+    "name": "أيهم عبد القادر فالح",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_2",
+    "groupId": "g1B",
+    "name": "جنه علي ناصر محمد",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_3",
+    "groupId": "g1B",
+    "name": "حوراء ازهر جعين عباس",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_4",
+    "groupId": "g1B",
+    "name": "داليا عادل حسين حمودي",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_5",
+    "groupId": "g1B",
+    "name": "داليا عادل محمد داود",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_6",
+    "groupId": "g1B",
+    "name": "رقية مصعب محمد اسماعيل",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_7",
+    "groupId": "g1B",
+    "name": "رقية منذر لهواك كاظم",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_8",
+    "groupId": "g1B",
+    "name": "رقية ميثم هاشم",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_9",
+    "groupId": "g1B",
+    "name": "زينب عقيل رديني",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_10",
+    "groupId": "g1B",
+    "name": "زينب وسام جليل اسماعيل",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_11",
+    "groupId": "g1B",
+    "name": "سارة صادق جعفر كاظم",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_12",
+    "groupId": "g1B",
+    "name": "سيف خالد وليد محمود",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_13",
+    "groupId": "g1B",
+    "name": "طيبة حسين جاسم كريم",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_14",
+    "groupId": "g1B",
+    "name": "عباس احمد علي",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_15",
+    "groupId": "g1B",
+    "name": "علي حسين كامل حبيب",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_16",
+    "groupId": "g1B",
+    "name": "علي حيدر عبد الجبار",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_17",
+    "groupId": "g1B",
+    "name": "علي حيدر عويد جوده",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_18",
+    "groupId": "g1B",
+    "name": "فاطمة حقي اسماعيل خليل",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_19",
+    "groupId": "g1B",
+    "name": "فاطمة محمد نصيف جاسم شرف",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_20",
+    "groupId": "g1B",
+    "name": "لجين محمد زكي شاكر",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_21",
+    "groupId": "g1B",
+    "name": "محمد هشام شكر محمود",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_22",
+    "groupId": "g1B",
+    "name": "محمود ياسين احمد ياسين",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_23",
+    "groupId": "g1B",
+    "name": "مرتضى سالم مهدي",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_24",
+    "groupId": "g1B",
+    "name": "مريم رائد نهاد",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_25",
+    "groupId": "g1B",
+    "name": "مريم علي طالب نايف",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_26",
+    "groupId": "g1B",
+    "name": "مريم فارس عبد الله حاتم",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_27",
+    "groupId": "g1B",
+    "name": "مهيمن حسين ابراهيم علوان",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_28",
+    "groupId": "g1B",
+    "name": "نرجس هادي عباس ثامر",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_29",
+    "groupId": "g1B",
+    "name": "نور الهدى كاظم حسن",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_30",
+    "groupId": "g1B",
+    "name": "هدى يحيى حمدان",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_31",
+    "groupId": "g1B",
+    "name": "هيا عارف عباس محمد",
+    "sid": "",
+    "note": ""
+   },
+   {
+    "id": "s_g1B_32",
+    "groupId": "g1B",
+    "name": "يونس عقيل يوسف مهدي",
+    "sid": "",
+    "note": ""
+   },
    {
     "id": "s_g2A_1",
     "groupId": "g2A",
@@ -1816,7 +2293,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الأحد 8:30-10:30",
-    "room": "ق6"
+    "room": "ق1"
    },
    {
     "id": "c_g1_2",
@@ -1829,7 +2306,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الأحد 10:30-12:30",
-    "room": "ق6"
+    "room": "ق1"
    },
    {
     "id": "c_g1_3",
@@ -1842,7 +2319,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الأحد 12:30-2:30",
-    "room": "ق6"
+    "room": "ق1"
    },
    {
     "id": "c_g1_4",
@@ -1855,7 +2332,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الاثنين 8:30-10:30",
-    "room": "ق6"
+    "room": "ق1"
    },
    {
     "id": "c_g1_5",
@@ -1868,7 +2345,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الاثنين 10:30-12:30",
-    "room": "ق6"
+    "room": "ق1"
    },
    {
     "id": "c_g1_6",
@@ -1880,8 +2357,8 @@ window.DEPT = {
     "lecturer": "م.د. تحسين",
     "type": "T",
     "weeklyHours": 1,
-    "schedule": "الثلاثاء 8:30-9:30",
-    "room": "المراسم المركزية"
+    "schedule": "الاثنين 12:30-1:30",
+    "room": "ق1"
    },
    {
     "id": "c_g1_7",
@@ -1892,9 +2369,9 @@ window.DEPT = {
     "nameEn": "Engineering Drawing (Practical)",
     "lecturer": "م.د. تحسين + م. هبة كاظم + م. علي كفاح",
     "type": "P",
-    "weeklyHours": 4,
-    "schedule": "الثلاثاء 10:30-2:30",
-    "room": "المراسم المركزية"
+    "weeklyHours": 2,
+    "schedule": "الثلاثاء 8:30-10:30",
+    "room": "ق1 / المراسم المركزية"
    },
    {
     "id": "c_g1_8",
@@ -1907,7 +2384,7 @@ window.DEPT = {
     "type": "U",
     "weeklyHours": 2,
     "schedule": "الأربعاء 8:30-10:30",
-    "room": "ق6"
+    "room": "ق1"
    },
    {
     "id": "c_g1_9",
@@ -1920,7 +2397,7 @@ window.DEPT = {
     "type": "U",
     "weeklyHours": 2,
     "schedule": "الأربعاء 10:30-12:30",
-    "room": "ق6"
+    "room": "ق1"
    },
    {
     "id": "c_g1_10",
@@ -1932,8 +2409,8 @@ window.DEPT = {
     "lecturer": "م.د. نور عدنان",
     "type": "U",
     "weeklyHours": 2,
-    "schedule": "الخميس 9:30-11:30",
-    "room": "ق6"
+    "schedule": "الخميس 10:30-12:30",
+    "room": "ق1"
    },
    {
     "id": "c_g1_11",
@@ -1945,8 +2422,151 @@ window.DEPT = {
     "lecturer": "م.د. حياة كريم",
     "type": "U",
     "weeklyHours": 2,
-    "schedule": "الخميس 11:30-1:30",
-    "room": "ق6"
+    "schedule": "الخميس 8:30-10:30",
+    "room": "ق1"
+   },
+   {
+    "id": "c_g1B_1",
+    "yearId": "2026-2027",
+    "termId": "t1",
+    "groupId": "g1B",
+    "nameAr": "الرياضيات 1",
+    "nameEn": "Mathematics I",
+    "lecturer": "ا.م.د. نورا جاسم",
+    "type": "T",
+    "weeklyHours": 2,
+    "schedule": "الأحد 8:30-10:30",
+    "room": "ق2"
+   },
+   {
+    "id": "c_g1B_2",
+    "yearId": "2026-2027",
+    "termId": "t1",
+    "groupId": "g1B",
+    "nameAr": "الجيولوجيا الهندسية وفيزياء التربة (نظري)",
+    "nameEn": "Engineering Geology & Soil Physics (Theory)",
+    "lecturer": "م.د. نور عدنان",
+    "type": "T",
+    "weeklyHours": 2,
+    "schedule": "الأحد 10:30-12:30",
+    "room": "ق2"
+   },
+   {
+    "id": "c_g1B_3",
+    "yearId": "2026-2027",
+    "termId": "t1",
+    "groupId": "g1B",
+    "nameAr": "مبادئ الموارد المائية (نظري)",
+    "nameEn": "Principles of Water Resources (Theory)",
+    "lecturer": "م.د. حياة كريم",
+    "type": "T",
+    "weeklyHours": 2,
+    "schedule": "الأحد 12:30-2:30",
+    "room": "ق2"
+   },
+   {
+    "id": "c_g1B_4",
+    "yearId": "2026-2027",
+    "termId": "t1",
+    "groupId": "g1B",
+    "nameAr": "اللغة العربية",
+    "nameEn": "Arabic Language",
+    "lecturer": "م.د. بشير",
+    "type": "T",
+    "weeklyHours": 2,
+    "schedule": "الاثنين 8:30-10:30",
+    "room": "ق2"
+   },
+   {
+    "id": "c_g1B_5",
+    "yearId": "2026-2027",
+    "termId": "t1",
+    "groupId": "g1B",
+    "nameAr": "الميكانيك الهندسي 1 (نظري)",
+    "nameEn": "Engineering Mechanics I (Theory)",
+    "lecturer": "م. علي كفاح",
+    "type": "T",
+    "weeklyHours": 2,
+    "schedule": "الاثنين 10:30-12:30",
+    "room": "ق2"
+   },
+   {
+    "id": "c_g1B_6",
+    "yearId": "2026-2027",
+    "termId": "t1",
+    "groupId": "g1B",
+    "nameAr": "الرسم الهندسي (نظري)",
+    "nameEn": "Engineering Drawing (Theory)",
+    "lecturer": "م.د. تحسين",
+    "type": "T",
+    "weeklyHours": 1,
+    "schedule": "الاثنين 1:30-2:30",
+    "room": "ق2"
+   },
+   {
+    "id": "c_g1B_7",
+    "yearId": "2026-2027",
+    "termId": "t1",
+    "groupId": "g1B",
+    "nameAr": "الرسم الهندسي (عملي)",
+    "nameEn": "Engineering Drawing (Practical)",
+    "lecturer": "م.د. تحسين + م. هبة كاظم + م. علي كفاح",
+    "type": "P",
+    "weeklyHours": 4,
+    "schedule": "الثلاثاء 10:30-2:30",
+    "room": "المراسم المركزية"
+   },
+   {
+    "id": "c_g1B_8",
+    "yearId": "2026-2027",
+    "termId": "t1",
+    "groupId": "g1B",
+    "nameAr": "الرياضيات 1 (توتوريال)",
+    "nameEn": "Mathematics I (Tutorial)",
+    "lecturer": "ا.م.د. نورا جاسم",
+    "type": "U",
+    "weeklyHours": 2,
+    "schedule": "الأربعاء 8:30-10:30",
+    "room": "ق2"
+   },
+   {
+    "id": "c_g1B_9",
+    "yearId": "2026-2027",
+    "termId": "t1",
+    "groupId": "g1B",
+    "nameAr": "الميكانيك الهندسي 1 (توتوريال)",
+    "nameEn": "Engineering Mechanics I (Tutorial)",
+    "lecturer": "م. علي كفاح",
+    "type": "U",
+    "weeklyHours": 2,
+    "schedule": "الأربعاء 10:30-12:30",
+    "room": "ق2"
+   },
+   {
+    "id": "c_g1B_10",
+    "yearId": "2026-2027",
+    "termId": "t1",
+    "groupId": "g1B",
+    "nameAr": "الجيولوجيا الهندسية وفيزياء التربة (توتوريال)",
+    "nameEn": "Engineering Geology & Soil Physics (Tutorial)",
+    "lecturer": "م.د. نور عدنان",
+    "type": "U",
+    "weeklyHours": 2,
+    "schedule": "الخميس 8:30-10:30",
+    "room": "ق2"
+   },
+   {
+    "id": "c_g1B_11",
+    "yearId": "2026-2027",
+    "termId": "t1",
+    "groupId": "g1B",
+    "nameAr": "مبادئ الموارد المائية (توتوريال)",
+    "nameEn": "Principles of Water Resources (Tutorial)",
+    "lecturer": "م.د. حياة كريم",
+    "type": "U",
+    "weeklyHours": 2,
+    "schedule": "الخميس 10:30-12:30",
+    "room": "ق2"
    },
    {
     "id": "c_g2A_1",
@@ -1959,7 +2579,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الأحد 8:30-10:30",
-    "room": "ق1"
+    "room": "ق7"
    },
    {
     "id": "c_g2A_2",
@@ -1972,7 +2592,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الأحد 10:30-12:30",
-    "room": "ق1"
+    "room": "ق7"
    },
    {
     "id": "c_g2A_3",
@@ -1998,7 +2618,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الاثنين 8:30-10:30",
-    "room": "ق1"
+    "room": "ق7"
    },
    {
     "id": "c_g2A_5",
@@ -2011,7 +2631,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الاثنين 10:30-12:30",
-    "room": "ق1"
+    "room": "ق7"
    },
    {
     "id": "c_g2A_6",
@@ -2024,7 +2644,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الاثنين 12:30-2:30",
-    "room": "ق1"
+    "room": "ق7"
    },
    {
     "id": "c_g2A_7",
@@ -2037,7 +2657,7 @@ window.DEPT = {
     "type": "U",
     "weeklyHours": 2,
     "schedule": "الثلاثاء 8:30-10:30",
-    "room": "ق1"
+    "room": "ق7"
    },
    {
     "id": "c_g2A_8",
@@ -2063,7 +2683,7 @@ window.DEPT = {
     "type": "P",
     "weeklyHours": 2,
     "schedule": "الثلاثاء 12:30-2:30",
-    "room": "مختبر المواد"
+    "room": "ق7"
    },
    {
     "id": "c_g2A_10",
@@ -2089,7 +2709,7 @@ window.DEPT = {
     "type": "U",
     "weeklyHours": 2,
     "schedule": "الأربعاء 10:30-12:30",
-    "room": "ق1"
+    "room": "ق7"
    },
    {
     "id": "c_g2A_12",
@@ -2102,7 +2722,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الأربعاء 12:30-2:30",
-    "room": "ق1"
+    "room": "ق7"
    },
    {
     "id": "c_g2A_13",
@@ -2128,7 +2748,7 @@ window.DEPT = {
     "type": "U",
     "weeklyHours": 2,
     "schedule": "الخميس 10:30-12:30",
-    "room": "ق1"
+    "room": "ق7"
    },
    {
     "id": "c_g3B_1",
@@ -2141,7 +2761,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الأحد 8:30-10:30",
-    "room": "ق2"
+    "room": "ق3"
    },
    {
     "id": "c_g3B_2",
@@ -2154,7 +2774,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الأحد 10:30-12:30",
-    "room": "ق2"
+    "room": "ق3"
    },
    {
     "id": "c_g3B_3",
@@ -2167,7 +2787,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الأحد 12:30-2:30",
-    "room": "ق2"
+    "room": "ق3"
    },
    {
     "id": "c_g3B_4",
@@ -2180,7 +2800,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الاثنين 8:30-10:30",
-    "room": "ق2"
+    "room": "ق3"
    },
    {
     "id": "c_g3B_5",
@@ -2206,7 +2826,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الاثنين 12:30-2:30",
-    "room": "ق2"
+    "room": "ق3"
    },
    {
     "id": "c_g3B_7",
@@ -2219,7 +2839,7 @@ window.DEPT = {
     "type": "U",
     "weeklyHours": 2,
     "schedule": "الثلاثاء 8:30-10:30",
-    "room": "ق2"
+    "room": "ق3"
    },
    {
     "id": "c_g3B_8",
@@ -2232,7 +2852,7 @@ window.DEPT = {
     "type": "U",
     "weeklyHours": 1,
     "schedule": "الثلاثاء 10:30-11:30",
-    "room": "ق2"
+    "room": "ق3"
    },
    {
     "id": "c_g3B_9",
@@ -2245,7 +2865,7 @@ window.DEPT = {
     "type": "U",
     "weeklyHours": 1,
     "schedule": "الأربعاء 8:30-9:30",
-    "room": "ق2"
+    "room": "ق3"
    },
    {
     "id": "c_g3B_10",
@@ -2271,7 +2891,7 @@ window.DEPT = {
     "type": "U",
     "weeklyHours": 2,
     "schedule": "الأربعاء 11:30-1:30",
-    "room": "ق2"
+    "room": "ق3"
    },
    {
     "id": "c_g3B_12",
@@ -2284,7 +2904,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الخميس 8:30-10:30",
-    "room": "ق2"
+    "room": "ق3"
    },
    {
     "id": "c_g3B_13",
@@ -2297,7 +2917,7 @@ window.DEPT = {
     "type": "U",
     "weeklyHours": 2,
     "schedule": "الخميس 10:30-12:30",
-    "room": "ق2"
+    "room": "ق3"
    },
    {
     "id": "c_g3B_14",
@@ -2310,7 +2930,7 @@ window.DEPT = {
     "type": "U",
     "weeklyHours": 2,
     "schedule": "الخميس 12:30-2:30",
-    "room": "ق2"
+    "room": "ق3"
    },
    {
     "id": "c_g3Y_1",
@@ -2544,7 +3164,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الأحد 8:30-10:30",
-    "room": "ق3"
+    "room": "ق4"
    },
    {
     "id": "c_g4A_2",
@@ -2557,7 +3177,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الأحد 10:30-12:30",
-    "room": "ق3"
+    "room": "ق4"
    },
    {
     "id": "c_g4A_3",
@@ -2570,7 +3190,7 @@ window.DEPT = {
     "type": "U",
     "weeklyHours": 2,
     "schedule": "الأحد 12:30-2:30",
-    "room": "ق3"
+    "room": "ق4"
    },
    {
     "id": "c_g4A_4",
@@ -2596,7 +3216,7 @@ window.DEPT = {
     "type": "P",
     "weeklyHours": 3,
     "schedule": "الاثنين 9:30-10:30 / الخميس 10:30-12:30",
-    "room": "مختبر البرمجة / ق3"
+    "room": "مختبر البرمجة / ق4"
    },
    {
     "id": "c_g4A_6",
@@ -2609,7 +3229,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الاثنين 10:30-12:30",
-    "room": "ق3"
+    "room": "ق4"
    },
    {
     "id": "c_g4A_7",
@@ -2622,7 +3242,7 @@ window.DEPT = {
     "type": "X",
     "weeklyHours": 4,
     "schedule": "الثلاثاء 8:30-10:30 / الخميس 12:30-2:30",
-    "room": "ق3"
+    "room": "ق4"
    },
    {
     "id": "c_g4A_8",
@@ -2635,7 +3255,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الثلاثاء 10:30-12:30",
-    "room": "ق3"
+    "room": "ق4"
    },
    {
     "id": "c_g4A_9",
@@ -2648,7 +3268,7 @@ window.DEPT = {
     "type": "U",
     "weeklyHours": 2,
     "schedule": "الأربعاء 8:30-10:30",
-    "room": "ق3"
+    "room": "ق4"
    },
    {
     "id": "c_g4A_10",
@@ -2674,7 +3294,7 @@ window.DEPT = {
     "type": "U",
     "weeklyHours": 2,
     "schedule": "الأربعاء 12:30-2:30",
-    "room": "ق3"
+    "room": "ق4"
    },
    {
     "id": "c_g4A_12",
@@ -2700,7 +3320,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الأحد 8:30-10:30",
-    "room": "ق4"
+    "room": "ق6"
    },
    {
     "id": "c_g4B_2",
@@ -2713,7 +3333,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الأحد 10:30-12:30",
-    "room": "ق4"
+    "room": "ق6"
    },
    {
     "id": "c_g4B_3",
@@ -2726,7 +3346,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 1,
     "schedule": "الأحد 12:30-1:30",
-    "room": "ق4"
+    "room": "ق6"
    },
    {
     "id": "c_g4B_4",
@@ -2739,7 +3359,7 @@ window.DEPT = {
     "type": "X",
     "weeklyHours": 2,
     "schedule": "الاثنين 8:30-10:30",
-    "room": "ق4"
+    "room": "ق6"
    },
    {
     "id": "c_g4B_5",
@@ -2765,7 +3385,7 @@ window.DEPT = {
     "type": "P",
     "weeklyHours": 3,
     "schedule": "الاثنين 11:30-12:30 / الخميس 8:30-10:30",
-    "room": "مختبر البرمجة / ق4"
+    "room": "مختبر البرمجة / ق6"
    },
    {
     "id": "c_g4B_7",
@@ -2791,7 +3411,7 @@ window.DEPT = {
     "type": "U",
     "weeklyHours": 2,
     "schedule": "الثلاثاء 8:30-10:30",
-    "room": "ق4"
+    "room": "ق6"
    },
    {
     "id": "c_g4B_9",
@@ -2804,7 +3424,7 @@ window.DEPT = {
     "type": "U",
     "weeklyHours": 2,
     "schedule": "الثلاثاء 10:30-12:30",
-    "room": "ق4"
+    "room": "ق6"
    },
    {
     "id": "c_g4B_10",
@@ -2817,7 +3437,7 @@ window.DEPT = {
     "type": "U",
     "weeklyHours": 2,
     "schedule": "الثلاثاء 12:30-2:30",
-    "room": "ق4"
+    "room": "ق6"
    },
    {
     "id": "c_g4B_11",
@@ -2830,7 +3450,7 @@ window.DEPT = {
     "type": "U",
     "weeklyHours": 2,
     "schedule": "الأربعاء 10:30-12:30",
-    "room": "ق4"
+    "room": "ق6"
    },
    {
     "id": "c_g4B_12",
@@ -2843,7 +3463,7 @@ window.DEPT = {
     "type": "T",
     "weeklyHours": 2,
     "schedule": "الأربعاء 12:30-2:30",
-    "room": "ق4"
+    "room": "ق6"
    },
    {
     "id": "c_g4Y_1",
